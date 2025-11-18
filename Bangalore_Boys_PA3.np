@@ -1,0 +1,30 @@
+PROGRAM analytics;
+VAR x, y: INTEGER;
+VAR msg: STRING;
+
+FUNCTION add(a, b: INTEGER): INTEGER;
+VAR temp: INTEGER;
+BEGIN
+    temp := a + b;
+    add := temp;
+END;
+
+BEGIN
+    x := 5;
+    y := 3;
+    msg := 'ready';
+    x := add(x, y);
+    IF x > y THEN
+    BEGIN
+        PRINT x;
+    END
+    ELSE
+    BEGIN
+        READ y;
+    END;
+    WHILE x > y DO
+    BEGIN
+        x := x - 1;
+    END;
+    PRINT msg;
+END.
